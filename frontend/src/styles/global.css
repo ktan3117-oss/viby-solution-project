@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+    /* AURA Earthy Colour Palette */
+
+    --forest: #263F32;
+    --deep-green: #183D32;
+    --olive: #687C54;
+    --sage: #A7B49A;
+
+    --cream: #F8F5ED;
+    --beige: #EAE1D1;
+    --sand: #D5C2A5;
+
+    --brown: #806348;
+    --dark-brown: #574332;
+
+    --text: #34372F;
+    --muted: #817E71;
+    --white: #FFFFFF;
+
+    /* Typography */
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    background: var(--cream);
+    color: var(--text);
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+}

@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+    --forest: #244C3A;
+    --forest-dark: #1B3B2D;
+    --sage: #788B68;
+    --ivory: #F5F0E5;
+    --gold: #B68A55;
+    --brown: #806348;
+    --text: #343C32;
+    --muted: #85877D;
+    --border: #DDD8CC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+}
+
+.login-page {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    min-height: 100vh;
+    background: var(--ivory);
+}
+
+/* LEFT IMAGE */
+
+.login-image-section {
+    min-height: 100vh;
+    overflow: hidden;
+    background: #D9C8A9;
+}
+
+.login-image {
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* RIGHT SECTION */
+
+.login-content-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 42px 48px;
+    background: var(--ivory);
+}
+
+.login-content {
+    width: 100%;
+    max-width: 490px;
+    margin: auto;
+}
+
+/* BRAND */
+
+.brand-header {
+    text-align: center;
+    margin-bottom: 27px;
+}
+
+.botanical-logo {
+    width: 43px;
+    height: 43px;
+    color: var(--forest);
+    margin-bottom: 4px;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: 7px;
+    color: var(--forest);
+}
+
+.brand-tagline {
+    margin-top: 5px;
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--brown);
+}
+
+/* INTRODUCTION */
+
+.brand-introduction {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.intro-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.2px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.brand-introduction h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.22;
+    font-weight: 500;
+    color: var(--forest);
+}
+
+.brand-introduction h2 span {
+    color: var(--brown);
+    font-style: italic;
+}
+
+.intro-description {
+    max-width: 400px;
+    margin: 10px auto 0;
+    color: #74776C;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* THREE PILLARS */
+
+.trust-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 17px 0;
+    margin-bottom: 24px;
+    border-top: 1px solid #DED8CA;
+    border-bottom: 1px solid #DED8CA;
+}
+
+.pillar {
+    text-align: center;
+    padding: 0 3px;
+}
+
+.pillar-icon {
+    width: 35px;
+    height: 35px;
+    margin: 0 auto 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #EAE7D9;
+    color: var(--forest);
+}
+
+.pillar-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.pillar h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 4px;
+}
+
+.pillar p {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+/* LOGIN FORM */
+
+.login-form-section {
+    width: 100%;
+}
+
+.form-heading {
+    margin-bottom: 17px;
+}
+
+.form-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: var(--forest);
+    margin-bottom: 4px;
+}
+
+.form-heading p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #454B40;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 45px;
+    padding: 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    outline: none;
+    background: #FBF9F3;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(120, 139, 104, 0.12);
+}
+
+.form-group input::placeholder {
+    color: #AAA99F;
+}
+
+/* PASSWORD */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--sage);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.forgot-password-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 9px;
+}
+
+.forgot-password-row a {
+    color: var(--forest);
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.forgot-password-row a:hover,
+.signup-text a:hover {
+    color: var(--gold);
+}
+
+/* REMEMBER ME */
+
+.form-options {
+    margin: 15px 0 18px;
+}
+
+.remember-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #6F7169;
+    cursor: pointer;
+}
+
+.remember-label input {
+    accent-color: var(--forest);
+    width: 14px;
+    height: 14px;
+}
+
+/* SIGN IN BUTTON */
+
+.login-button {
+    width: 100%;
+    height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: none;
+    border-radius: 5px;
+    background: var(--forest);
+    color: #FFFFFF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.2s;
+}
+
+.login-button:hover {
+    background: var(--forest-dark);
+    transform: translateY(-1px);
+}
+
+.login-button span {
+    font-size: 18px;
+}
+
+/* SIGN UP */
+
+.signup-text {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 17px;
+}
+
+.signup-text a {
+    color: var(--forest);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+.login-footer {
+    text-align: center;
+    margin-top: 23px;
+}
+
+.login-footer p {
+    font-size: 9px;
+    color: #A09D90;
+    letter-spacing: 0.2px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .login-page {
+        grid-template-columns: 40% 60%;
+    }
+
+    .login-content-section {
+        padding: 35px 30px;
+    }
+
+    .brand-introduction h2 {
+        font-size: 30px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .login-page {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .login-image-section {
+        min-height: 240px;
+        height: 240px;
+    }
+
+    .login-image {
+        min-height: 240px;
+        height: 240px;
+        object-position: center 55%;
+    }
+
+    .login-content-section {
+        padding: 35px 22px 28px;
+    }
+
+    .login-content {
+        max-width: 460px;
+    }
+
+    .brand-header {
+        margin-bottom: 25px;
+    }
+
+    .brand-name {
+        font-size: 34px;
+    }
+
+    .brand-introduction h2 {
+        font-size: 31px;
+    }
+
+    .trust-pillars {
+        gap: 5px;
+    }
+
+    .pillar h3 {
+        font-size: 11px;
+    }
+
+    .pillar p {
+        font-size: 9px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .login-image-section,
+    .login-image {
+        height: 200px;
+        min-height: 200px;
+    }
+
+    .login-content-section {
+        padding: 28px 17px;
+    }
+
+    .brand-introduction h2 {
+        font-size: 27px;
+    }
+
+    .pillar h3 {
+        font-size: 10px;
+    }
+}
