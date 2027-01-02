@@ -1,0 +1,83 @@
+:root { --forest: #344F3B; --ivory: #FBFAF6; --lime: #D2E69E; --card: #1e3023; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--forest); color: var(--ivory); font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif; }
+button, input { font: inherit; }
+.page { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; padding: 24px 16px; }
+.bg { position: fixed; inset: 0; width: 100%; height: 100%; }
+.card { position: relative; margin: auto; width: 100%; max-width: 430px; padding: 34px 36px 30px; background: var(--card); border: 1px solid rgba(210, 230, 158, .28); border-radius: 28px; box-shadow: 0 30px 70px rgba(10, 22, 13, .55); }
+.brand { display: flex; justify-content: center; align-items: center; gap: 12px; font-size: 44px; letter-spacing: 1px; font-weight: 700; }
+.brand svg { width: 48px; height: 44px; }
+h1 { text-align: center; font-size: 32px; margin: 10px 0 24px; }
+.roles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+.roles button { display: flex; justify-content: center; align-items: center; gap: 10px; height: 46px; border-radius: 12px; border: 1.5px solid var(--lime); background: transparent; color: var(--ivory); cursor: pointer; }
+.roles button[aria-pressed=true] { background: var(--lime); color: var(--card); }
+.roles svg { width: 22px; height: 22px; }
+label { display: block; font-size: 15px; margin-bottom: 8px; }
+input { width: 100%; height: 44px; padding: 0 14px; font-size: 16px; color: var(--ivory); background: rgba(251, 250, 246, .04); border: 1px solid rgba(251, 250, 246, .32); border-radius: 12px; }
+input::placeholder { color: rgba(251, 250, 246, .5); font-size: 15px; }
+input[aria-invalid=true] { border-color: #ffb4a8; }
+input:-webkit-autofill { -webkit-text-fill-color: var(--ivory); -webkit-box-shadow: 0 0 0 40px var(--card) inset; }
+.password { position: relative; }
+.password input { padding-right: 50px; }
+.password button { position: absolute; right: 6px; top: 4px; width: 36px; height: 36px; background: none; border: 0; color: var(--ivory); cursor: pointer; border-radius: 8px; }
+.password svg { width: 22px; height: 22px; }
+.error { min-height: 20px; font-size: 13px; line-height: 20px; color: #ffb4a8; }
+a { color: var(--lime); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.forgot { display: block; width: max-content; margin: -12px 0 18px auto; font-size: 14px; }
+.submit { width: 100%; height: 48px; border: 0; border-radius: 12px; background: var(--lime); color: var(--card); font-size: 18px; font-weight: 700; cursor: pointer; }
+.submit:hover { background: var(--ivory); }
+.submit:disabled { opacity: .6; }
+.status { font-size: 13px; text-align: center; color: var(--lime); margin-top: 12px; }
+.status:empty { margin: 0; }
+.register { text-align: center; font-size: 14px; margin-top: 18px; }
+:focus-visible { outline: 2px solid var(--ivory); outline-offset: 2px; }
+@media (max-width: 420px) { .card { padding: 28px 20px 24px; } .brand { font-size: 38px; } }
+
+/* OTP page */
+.lead { text-align: center; font-size: 15px; line-height: 1.5; margin: -12px 0 24px; overflow-wrap: anywhere; }
+.otp { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 6px; }
+.otp input { height: 54px; padding: 0; text-align: center; font-size: 22px; font-weight: 700; }
+.otp input:focus { border-color: var(--lime); }
+.textlink { background: none; border: 0; color: var(--lime); cursor: pointer; font-size: inherit; }
+.textlink:hover { text-decoration: underline; }
+.timer { color: var(--lime); }
+.register + .register { margin-top: 8px; }
+.demo { margin-top: 18px; padding: 8px; text-align: center; font-size: 13px; border: 1px dashed rgba(210, 230, 158, .5); border-radius: 10px; }
+.tick { display: block; width: 72px; height: 72px; margin: 22px auto 0; }
+a.submit { display: flex; align-items: center; justify-content: center; }
+a.submit:hover { text-decoration: none; }
+@media (max-width: 420px) { .otp { gap: 6px; } .otp input { height: 48px; } }
+
+/* Patient details page */
+.box { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 12px; background: rgba(251, 250, 246, .04); border: 1px solid rgba(251, 250, 246, .32); border-radius: 12px; }
+.box:focus-within { border-color: var(--lime); box-shadow: 0 0 0 3px rgba(210, 230, 158, .18); }
+.box:has([aria-invalid=true]) { border-color: #ffb4a8; }
+.box-icon { flex: none; width: 20px; height: 20px; color: var(--lime); }
+.box input, .box select { flex: 1; min-width: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; color: var(--ivory); font: inherit; font-size: 16px; outline: none; }
+.box select { appearance: none; cursor: pointer; padding-right: 22px; }
+.box select.empty { color: rgba(251, 250, 246, .5); font-size: 15px; }
+.box option { background: var(--card); color: var(--ivory); }
+.box .chevron { flex: none; width: 18px; height: 18px; margin-left: -28px; pointer-events: none; color: var(--lime); }
+.prefix { padding-right: 10px; border-right: 1px solid rgba(251, 250, 246, .32); }
+.eye { flex: none; width: 32px; height: 32px; background: none; border: 0; color: var(--ivory); cursor: pointer; border-radius: 8px; }
+.eye svg { width: 22px; height: 22px; }
+.spin { display: flex; flex-direction: column; flex: none; }
+.spin button { display: grid; place-items: center; width: 28px; height: 20px; background: none; border: 0; color: var(--lime); cursor: pointer; border-radius: 5px; }
+.spin button:hover { background: rgba(210, 230, 158, .16); }
+.spin svg { width: 16px; height: 16px; }
+.pair { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; }
+.pair > div { min-width: 0; }
+.arrowed { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 4px; }
+.arrowed svg { width: 20px; height: 20px; transition: transform .2s; }
+.arrowed:hover svg { transform: translateX(4px); }
+@media (max-width: 420px) { .pair { grid-template-columns: 1fr; gap: 0; } }
+@media (prefers-reduced-motion: reduce) { .arrowed svg { transition: none; } }
+
+/* Rotating leaves. A smaller number of seconds turns them faster. */
+.wheel { position: fixed; width: 900px; height: 900px; translate: -50% -50%; fill: #2c4432; opacity: .88; filter: blur(6px); pointer-events: none; animation: turn 40s linear infinite; will-change: transform; }
+.wheel-left { left: 0; top: 85%; }
+.wheel-right { left: 100%; top: 0; animation-duration: 55s; animation-direction: reverse; }
+@keyframes turn { to { transform: rotate(360deg); } }
+@media (max-width: 600px) { .wheel { width: 560px; height: 560px; } }
+@media (prefers-reduced-motion: reduce) { .wheel { animation: none; } }
